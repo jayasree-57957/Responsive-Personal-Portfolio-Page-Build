@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jayasree's personal portfolio website.">
+  <title>Jayasree | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">Jayasree<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">B.Tech CSE Student</p>
+        <h1>Hi, I'm Jayasree</h1>
+        <h2>Aspiring Software Developer</h2>
+        <p class="intro">I enjoy learning new technologies and building useful projects through practice.</p>
+        <a class="primary-btn" href="#projects">Explore my work</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Decorative purple abstract shapes">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="initials">JS</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">Get to know me</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-card">
+        <p>I am a second-year B.Tech Computer Science Engineering student, passionate about software development and learning new technologies. I am currently improving my technical skills by working on beginner-friendly projects.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">What I'm learning</p>
+      <h2 class="section-title">My Skills</h2>
+      <div class="skill-list">
+        <span>Python</span><span>Java</span><span>HTML</span><span>CSS</span>
+        <span>JavaScript</span><span>SQL</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">🌿</div>
+          <h3>AI Plant Disease Detection</h3>
+          <p>A mini-project concept that helps identify possible plant diseases from a leaf image and shares basic care suggestions.</p>
+          <span class="project-tag">AI / Agriculture</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">💻</div>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive one-page website created to introduce my background, skills and project work.</p>
+          <span class="project-tag">HTML / CSS / JavaScript</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">🛒</div>
+          <h3>Product Catalogue</h3>
+          <p>A practice project concept featuring product cards, search, category filters and a simple cart.</p>
+          <span class="project-tag">JavaScript</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">Let's connect</p>
+      <h2 class="section-title">Contact Me</h2>
+      <p>I'm open to learning opportunities, internships and project collaborations.</p>
+      <a class="primary-btn" href="mailto:your-email@example.com">Email Me</a>
+      <p class="small-note">Replace the sample email address with your own before publishing.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Jayasree. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
